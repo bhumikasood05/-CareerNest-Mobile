@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-indigo-brand: #292B68;
+  --color-indigo-deep: #1E2050;
+  --color-lavender: #A99BFF;
+  --color-lavender-soft: #F0EDFF;
+  --color-violet-accent: #7457F5;
+  --color-violet-hover: #6246E0;
+  --color-bg-app: #F8F8FC;
+  --color-surface: #FFFFFF;
+  --color-ink: #20212B;
+  --color-ink-secondary: #5E6175;
+  --color-ink-muted: #8E92A4;
+  --color-emerald-success: #10B981;
+  --color-emerald-soft: #ECFDF5;
+  --color-amber-warm: #F59E0B;
+  --color-amber-soft: #FFFBEB;
+  --color-rose-soft: #FEF2F2;
+  --color-rose-accent: #EF4444;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Hide scrollbars inside mobile scroll container while keeping smooth scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle premium card shadow */
+.card-shadow {
+  box-shadow: 0 2px 12px rgba(41, 43, 104, 0.05), 0 1px 2px rgba(41, 43, 104, 0.03);
+}
+
+.card-shadow-lg {
+  box-shadow: 0 12px 32px rgba(41, 43, 104, 0.12), 0 2px 6px rgba(41, 43, 104, 0.05);
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #292B68 0%, #3E3B8C 55%, #7457F5 100%);
+}
+
+.nav-shadow {
+  box-shadow: 0 -6px 24px rgba(41, 43, 104, 0.08);
+}
+
+.safe-pb {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+/* Desktop presentation backdrop */
+.studio-backdrop {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(169, 155, 255, 0.24), transparent 42%),
+    radial-gradient(circle at 82% 82%, rgba(116, 87, 245, 0.14), transparent 45%),
+    #EFEFF7;
+}
