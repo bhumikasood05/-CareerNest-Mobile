@@ -128,6 +128,28 @@ npm run build
 
 ---
 
+## Auspify Technologies Internship Suite
+
+This project is part of my 4-task UI/UX Development Internship submission for **Auspify Technologies**:
+
+| Task | Difficulty | Project | Repository |
+| :--- | :--- | :--- | :--- |
+| **Task 2** | Easy | Landing Page UI Design | [CareerNest-Landing](https://github.com/bhumikasood05/-CareerNest-Landing) |
+| **Task 3** | Medium | Mobile App Prototype Design | [CareerNest-Mobile](https://github.com/bhumikasood05/-CareerNest-Mobile) *(this repo)* |
+| **Task 5** | Advanced | E-Commerce App UI/UX Design | [Shopora](https://github.com/bhumikasood05/Shopora) |
+| **Task 6** | Advanced | Complete Product Design Case Study | [CareerNest](https://github.com/bhumikasood05/CareerNest) |
+
+---
+
+## Final QA & Responsiveness Checklist
+
+- **Viewports verified**: `375px`, `390px`, `430px` (mobile-first frame + full-bleed on real mobile screens)
+- **Interactive state**: Verified `localStorage` persistence across refreshes for auth, applications, saved roles, skills, milestones, planner tasks, notifications, and profile edits
+- **Build check**: Clean production bundle with `vite build` (`0` errors)
+- **Sample-data clarity**: All sample listings in **Explore** are clearly labelled `Sample Opportunity`
+
+---
+
 ## Prototype Note
 
 - Internship listings in **Explore** are clearly labelled **Sample Opportunity** entries created for prototype demonstration — they are not real job openings.

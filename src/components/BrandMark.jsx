@@ -51,7 +51,7 @@ export function OnboardingIllustration({ step }) {
         <div className="absolute w-48 h-48 rounded-full bg-[#A99BFF]/20 blur-2xl" />
         {/* Layered mobile career organizer cards */}
         <div className="relative w-[220px] h-[190px]">
-          <div className="absolute top-2 right-0 w-[160px] rounded-2xl bg-white p-3.5 card-shadow-lg rotate-6 border border-[#292B68]/5">
+          <div className="absolute top-5 right-0 w-[160px] rounded-2xl bg-white p-3.5 card-shadow-lg rotate-6 border border-[#292B68]/5">
             <div className="flex items-center gap-2 mb-2">
               <span className="w-6 h-6 rounded-lg bg-[#ECFDF5] flex items-center justify-center text-[#10B981] text-xs font-bold">
                 ✓
@@ -85,7 +85,7 @@ export function OnboardingIllustration({ step }) {
             </div>
           </div>
 
-          <div className="absolute -top-1 left-2 px-3 py-1.5 rounded-2xl bg-[#292B68] text-white text-[11px] font-semibold shadow-lg flex items-center gap-1.5">
+          <div className="absolute -top-2 left-0 px-3 py-1.5 rounded-2xl bg-[#292B68] text-white text-[11px] font-semibold shadow-lg flex items-center gap-1.5 z-10">
             <span className="w-2 h-2 rounded-full bg-[#10B981]" />
             3 Active Roles
           </div>
