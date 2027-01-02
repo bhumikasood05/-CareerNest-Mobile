@@ -134,8 +134,8 @@ This project is part of my 4-task UI/UX Development Internship submission for **
 
 | Task | Difficulty | Project | Repository |
 | :--- | :--- | :--- | :--- |
-| **Task 2** | Easy | Landing Page UI Design | [CareerNest-Landing](https://github.com/bhumikasood05/-CareerNest-Landing) |
-| **Task 3** | Medium | Mobile App Prototype Design | [CareerNest-Mobile](https://github.com/bhumikasood05/-CareerNest-Mobile) *(this repo)* |
+| **Task 2** | Easy | Landing Page UI Design | [CareerNest-Landing](https://github.com/bhumikasood05/CareerNest-Landing) |
+| **Task 3** | Medium | Mobile App Prototype Design | [CareerNest-Mobile](https://github.com/bhumikasood05/CareerNest-Mobile) *(this repo)* |
 | **Task 5** | Advanced | E-Commerce App UI/UX Design | [Shopora](https://github.com/bhumikasood05/Shopora) |
 | **Task 6** | Advanced | Complete Product Design Case Study | [CareerNest](https://github.com/bhumikasood05/CareerNest) |
 
